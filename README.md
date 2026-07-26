@@ -16,9 +16,3 @@ This diagram maps out the core structural entities and relationships within the 
 
 ![Class Diagram](Hospital%20Management%20System%20%E2%80%93%20Class%20Diagram.jpg)
 
----
-
-## Project Planning
-
-The full schedule and task breakdown created in Microsoft Project can be found here:
-* [Hospital Project Planning](IS%20Project%20Planning.jpg)
